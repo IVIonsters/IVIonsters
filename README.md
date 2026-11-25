@@ -48,8 +48,8 @@
 ---
 
 ### 📌 Pinned Projects
+- [**Wildlands**](https://github.com/IVIonsters/project-wildlands): A beginner-friendly C# console project about exploring a wilderness, encountering original creatures, and recording discoveries.
 - [**Route-151**](https://github.com/IVIonsters/route-151): A PWA that lets you collect, battle, and trade Pokémon cards. Journey through Route-151 to become the ultimate Pokémon master!
-- [**IntelliQuest**](https://github.com/IVIonsters/IntelliQuest): A curated platform for developers to access educational resources, track progress, and explore video tutorials.
 - [**Zozzled**](https://github.com/IVIonsters/Zozzled): A feature-rich application for enhancing social interactions.
 
 ---
