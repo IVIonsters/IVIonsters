@@ -17,7 +17,7 @@
 
 ---
 
-- 📖 I’m currently diving deeper into advanced JavaScript concepts, mastering Node.js and React, and exploring modern development tools.
+- 📖 I’m currently working on learning C# / .Net.
 
 ---
 
